@@ -69,15 +69,6 @@ button { font-family: inherit; cursor: none; }
 .container { max-width: var(--maxw); margin: 0 auto; padding: 0 28px; }
 
 /* ===================== BACKGROUND FX ===================== */
-.bg-grid {
-  position: fixed; inset: 0; z-index: -2; pointer-events: none;
-  background-image:
-    linear-gradient(var(--border) 1px, transparent 1px),
-    linear-gradient(90deg, var(--border) 1px, transparent 1px);
-  background-size: 64px 64px;
-  mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 30%, transparent 75%);
-  opacity: 0.5;
-}
 .bg-glow {
   position: fixed; inset: 0; z-index: -2; pointer-events: none;
   background:
