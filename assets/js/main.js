@@ -249,7 +249,16 @@ function initNav() {
   const links = $("#navLinks");
   const burger = $("#hamburger");
 
-  window.addEventListener("scroll", () => nav.classList.toggle("is-scrolled", window.scrollY > 20), { passive: true });
+  let scrollFrame = 0;
+  const updateNav = () => {
+    if (scrollFrame) return;
+    scrollFrame = requestAnimationFrame(() => {
+      nav.classList.toggle("is-scrolled", window.scrollY > 20);
+      scrollFrame = 0;
+    });
+  };
+  window.addEventListener("scroll", updateNav, { passive: true });
+  updateNav();
 
   burger?.addEventListener("click", () => { links.classList.toggle("is-open"); burger.classList.toggle("is-open"); });
   links?.querySelectorAll("a").forEach((a) =>
@@ -268,10 +277,19 @@ function initNav() {
 
 function initProgress() {
   const bar = $("#scrollProgress");
-  window.addEventListener("scroll", () => {
-    const h = document.documentElement.scrollHeight - window.innerHeight;
-    bar.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + "%";
-  }, { passive: true });
+  let scrollFrame = 0;
+  const updateProgress = () => {
+    if (scrollFrame) return;
+    scrollFrame = requestAnimationFrame(() => {
+      const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = maxScroll > 0 ? Math.max(0, Math.min(window.scrollY / maxScroll, 1)) : 0;
+      bar.style.transform = `scaleX(${progress})`;
+      scrollFrame = 0;
+    });
+  };
+  window.addEventListener("scroll", updateProgress, { passive: true });
+  window.addEventListener("resize", updateProgress);
+  updateProgress();
 }
 
 function initCursor() {
@@ -303,7 +321,8 @@ function initParticles() {
   const wrap = $("#particles");
   if (!wrap) return;
   const colors = ["#e8b85b", "#22d3ee", "#818cf8", "#34d399"];
-  const COUNT = 18;
+  const isCompact = window.matchMedia("(pointer: coarse)").matches || window.innerWidth <= 768;
+  const COUNT = isCompact ? 6 : 18;
   for (let i = 0; i < COUNT; i++) {
     const p = document.createElement("div");
     p.className = "particle";
