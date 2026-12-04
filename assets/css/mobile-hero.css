@@ -1,0 +1,18 @@
+@media (max-width: 560px) {
+  .hero {
+    display: flex;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 82px 0 28px;
+  }
+
+  .hero__grid {
+    flex: 1;
+    min-height: calc(100svh - 110px);
+    align-content: space-between;
+  }
+
+  .hero__meta {
+    display: none;
+  }
+}
