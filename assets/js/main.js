@@ -383,6 +383,51 @@ function initYear() {
   if (y) y.textContent = new Date().getFullYear();
 }
 
+function initMobileHeroLayout() {
+  const style = document.createElement("style");
+  style.textContent = `
+    @media (max-width: 560px) {
+      .hero__grid {
+        align-content: space-evenly;
+        row-gap: clamp(14px, 1.8svh, 20px);
+      }
+
+      .hero__meta {
+        grid-column: 1 / -1;
+        grid-row: 4;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px 12px;
+        border-top: 1px solid var(--border);
+        padding-top: 12px;
+        font-size: 11px;
+      }
+
+      .hero__meta li { min-width: 0; }
+      .hero__meta li:nth-child(3) {
+        grid-column: 1 / -1;
+        overflow-wrap: anywhere;
+      }
+
+      .portrait-card__body {
+        display: flex;
+        grid-column: 1 / -1;
+        grid-row: 5;
+        padding: 12px 14px;
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        background: var(--surface);
+      }
+    }
+
+    @media (max-width: 560px) and (max-height: 720px) {
+      .hero__meta,
+      .portrait-card__body { display: none; }
+    }
+  `;
+  document.head.appendChild(style);
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   renderSkills();
   renderProjects();
@@ -400,4 +445,5 @@ document.addEventListener("DOMContentLoaded", () => {
   initForm();
   initYear();
   observeReveals();
+  initMobileHeroLayout();
 });
