@@ -1,62 +1,45 @@
 /* =========================================================
    BOUALEM ABDERAOUF — Portfolio
-   All content lives in the SITE_DATA object below.
+   All content lives in SITE_DATA.
    ========================================================= */
 
 const SITE_DATA = {
-  /* ---- SKILLS (groups of tags) ---- */
   skills: [
-    {
-      title: "Reverse Engineering",
-      icon: "code",
-      tags: ["Software & System Analysis", "Reverse Engineering Techniques", "Software Defined Radio (SDR)"]
-    },
-    {
-      title: "Networking",
-      icon: "network",
-      tags: ["Network Design", "Routing & Switching", "Network Administration", "Cisco Packet Tracer", "TCP/IP"]
-    },
-    {
-      title: "Cisco",
-      icon: "server",
-      tags: ["CCNA 1 & 2", "CCNP-level Knowledge", "Cisco Networking Projects", "Configuration"]
-    },
-    {
-      title: "Network Security",
-      icon: "shield",
-      tags: ["Network Security", "Cybersecurity Fundamentals", "IDS / Firewalls", "Threat Detection"]
-    },
-    {
-      title: "Programming",
-      icon: "layout",
-      tags: ["Python", "JavaScript", "C / C++", "HTML", "CSS"]
-    },
-    {
-      title: "AI & Machine Learning",
-      icon: "cpu",
-      tags: ["Machine Learning", "AI Fundamentals", "Computer Vision", "Handwriting Recognition", "Python"]
-    },
-    {
-      title: "Full-Stack Web",
-      icon: "code",
-      tags: ["Frontend", "Backend", "Web Portals", "Responsive UI", "REST APIs"]
-    },
-    {
-      title: "Tools",
-      icon: "tools",
-      tags: ["Git & GitHub", "VS Code", "PyCharm", "MATLAB", "Linux", "Windows"]
-    }
+    { title: "Reverse Engineering", icon: "code", tags: ["Software & System Analysis", "Reverse Engineering Techniques", "Software Defined Radio (SDR)"] },
+    { title: "Networking", icon: "network", tags: ["Network Design", "Routing & Switching", "Network Administration", "Cisco Packet Tracer", "TCP/IP"] },
+    { title: "Cisco", icon: "server", tags: ["CCNA 1 & 2", "CCNP-level Knowledge", "Cisco Networking Projects", "Configuration"] },
+    { title: "Network Security", icon: "shield", tags: ["Network Security", "Cybersecurity Fundamentals", "IDS / Firewalls", "Threat Detection"] },
+    { title: "Programming", icon: "layout", tags: ["Python", "JavaScript", "C / C++", "HTML", "CSS"] },
+    { title: "AI & Machine Learning", icon: "cpu", tags: ["Machine Learning", "AI Fundamentals", "Computer Vision", "Handwriting Recognition", "Python"] },
+    { title: "Full-Stack Web", icon: "code", tags: ["Frontend", "Backend", "Web Portals", "Responsive UI", "REST APIs"] },
+    { title: "Tools", icon: "tools", tags: ["Git & GitHub", "VS Code", "PyCharm", "MATLAB", "Linux", "Windows"] }
   ],
 
-  /* ---- PROJECTS ----
-     Real GitHub repo links where available. */
   projects: [
     {
       name: "NetworkGuard",
-      desc: "Startup project — AI-powered network monitoring and anomaly detection for SMEs. Real traffic capture, persistent device identification and a detailed incident dashboard for IT teams.",
-      tags: ["Networking", "AI/ML", "Security"],
+      desc: "Startup — AI-powered network monitoring and anomaly detection for SMEs. Real traffic capture, persistent device identification and a detailed incident dashboard for IT teams. I lead as Founder, CEO & CTO.",
+      tags: ["Startup", "Networking", "AI/ML", "Security"],
       icon: "shield",
       repo: "https://github.com/raouf2103/NetworkGuard_AI",
+      demo: "",
+      featured: true,
+      badge: "Founder · CEO · CTO"
+    },
+    {
+      name: "menuDZ",
+      desc: "A professional digital-menu SaaS platform for restaurants, built with Node.js, Express and MongoDB.",
+      tags: ["SaaS", "Node.js", "Express", "MongoDB"],
+      icon: "layout",
+      repo: "https://github.com/raouf2103/menuDZ",
+      demo: ""
+    },
+    {
+      name: "SDR Reverse Engineering",
+      desc: "Software Defined Radio reverse engineering — signal analysis and protocol reverse engineering using Python.",
+      tags: ["Reverse Engineering", "Networking"],
+      icon: "code",
+      repo: "https://github.com/raouf2103/Software-Defined-Radio-SDR-reverse-engineering-",
       demo: ""
     },
     {
@@ -92,14 +75,6 @@ const SITE_DATA = {
       demo: ""
     },
     {
-      name: "SDR Reverse Engineering",
-      desc: "Applied reverse-engineering on a Software Defined Radio project — signal analysis and protocol reverse engineering.",
-      tags: ["Reverse Engineering", "Networking"],
-      icon: "code",
-      repo: "https://github.com/raouf2103",
-      demo: ""
-    },
-    {
       name: "Cisco Networking Projects",
       desc: "Practical projects applying network configuration, routing and switching using Cisco tools.",
       tags: ["Networking", "Cisco"],
@@ -109,64 +84,20 @@ const SITE_DATA = {
     }
   ],
 
-  /* ---- EXPERIENCE ---- */
   experience: [
-    {
-      date: "Sep 2025 – May 2025",
-      role: "Brand Ambassador",
-      org: "Japan Tobacco International (JTI)",
-      desc: "Represented the brand, developed commercial partnerships, supported activations and monitored market performance.",
-      tags: ["Commercial", "Partnerships"]
-    },
-    {
-      date: "May 2025 – Sep 2025",
-      role: "Promoter Supervisor & Merchandiser",
-      org: "Philip Morris International (PMI)",
-      desc: "Supervised and coached a promoter team, coordinated field execution and monitored performance.",
-      tags: ["Supervision", "Merchandising"]
-    },
-    {
-      date: "Jun 2024 – May 2025",
-      role: "Senior Commercial Promoter",
-      org: "Philip Morris International (PMI)",
-      desc: "Managed customer relationships and regularly exceeded monthly sales targets, reaching over 130% of quota.",
-      tags: ["Sales", "CRM"]
-    }
+    { date: "2025 — Present", role: "Founder, CEO & CTO", org: "NetworkGuard", desc: "Building an AI-powered network monitoring & anomaly detection platform for SMEs. Leading product, business strategy and technical architecture.", tags: ["Startup", "Leadership", "Security"] },
+    { date: "Sep 2025 – May 2025", role: "Brand Ambassador", org: "Japan Tobacco International (JTI)", desc: "Represented the brand, developed commercial partnerships, supported activations and monitored market performance.", tags: ["Commercial", "Partnerships"] },
+    { date: "May 2025 – Sep 2025", role: "Promoter Supervisor & Merchandiser", org: "Philip Morris International (PMI)", desc: "Supervised and coached a promoter team, coordinated field execution and monitored performance.", tags: ["Supervision", "Merchandising"] },
+    { date: "Jun 2024 – May 2025", role: "Senior Commercial Promoter", org: "Philip Morris International (PMI)", desc: "Managed customer relationships and regularly exceeded monthly sales targets, reaching over 130% of quota.", tags: ["Sales", "CRM"] }
   ],
 
-  /* ---- EDUCATION ---- */
   education: [
-    {
-      date: "2025 — 2027",
-      role: "Master's in Telecommunications and Networks",
-      org: "M'Hamed Bougara University, Boumerdes",
-      desc: "Second year — advanced networking, telecommunications and network systems.",
-      tags: ["Networks", "Telecom"]
-    },
-    {
-      date: "2022 — 2025",
-      role: "Licence in Telecommunications",
-      org: "M'Hamed Bougara University, Boumerdes",
-      desc: "Bachelor's degree in Telecommunications — networks, signals, protocols and communication systems.",
-      tags: ["Telecom"]
-    },
-    {
-      date: "2020 — 2022",
-      role: "Mathematics and Computer Science (MI)",
-      org: "University studies",
-      desc: "Mathematics and Computer Science university studies.",
-      tags: ["Maths", "CS"]
-    },
-    {
-      date: "2020",
-      role: "Baccalaureate in Science",
-      org: "Mention Bien",
-      desc: "Scientific Baccalaureate — passed with distinction.",
-      tags: ["Science"]
-    }
+    { date: "2025 — 2027", role: "Master's in Telecommunications and Networks", org: "M'Hamed Bougara University, Boumerdes", desc: "Second year — advanced networking, telecommunications and network systems.", tags: ["Networks", "Telecom"] },
+    { date: "2022 — 2025", role: "Licence in Telecommunications", org: "M'Hamed Bougara University, Boumerdes", desc: "Bachelor's degree in Telecommunications — networks, signals, protocols and communication systems.", tags: ["Telecom"] },
+    { date: "2020 — 2022", role: "Mathematics and Computer Science (MI)", org: "University studies", desc: "Mathematics and Computer Science university studies.", tags: ["Maths", "CS"] },
+    { date: "2020", role: "Baccalaureate in Science", org: "Mention Bien", desc: "Scientific Baccalaureate — passed with distinction.", tags: ["Science"] }
   ],
 
-  /* ---- CERTIFICATIONS ---- */
   certifications: [
     { name: "CS50AI — Introduction to Artificial Intelligence with Python", meta: "HarvardX / edX · June 2026" },
     { name: "CS109xa — Machine Learning and AI with Python", meta: "HarvardX / edX · June 2026" },
@@ -174,7 +105,6 @@ const SITE_DATA = {
     { name: "HLS2X — Contract Law: From Trust to Promise to Contract", meta: "HarvardX / edX · June 2026" }
   ],
 
-  /* ---- CONTACT ---- */
   contacts: [
     { key: "Email", value: "abderaouf.boualem21@gmail.com", href: "mailto:abderaouf.boualem21@gmail.com", icon: "mail" },
     { key: "Phone", value: "+213 540 200 728", href: "tel:+213540200728", icon: "phone" },
@@ -187,7 +117,7 @@ const SITE_DATA = {
 };
 
 /* =========================================================
-   ICON LIBRARY
+   ICONS
    ========================================================= */
 const ICONS = {
   shield: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
@@ -208,7 +138,7 @@ const ICONS = {
 
 function svg(name, size = 18) {
   const p = ICONS[name] || ICONS.code;
-  return `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+  return `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
 }
 
 /* =========================================================
@@ -236,7 +166,8 @@ function renderProjects() {
   const grid = $("#projectsGrid");
   if (!grid) return;
   grid.innerHTML = SITE_DATA.projects.map((p) => `
-    <article class="project" data-reveal>
+    <article class="project${p.featured ? " project--featured" : ""}" data-reveal data-tilt>
+      ${p.badge ? `<span class="project__badge">${p.badge}</span>` : ""}
       <div class="project__top">
         <span class="project__icon">${svg(p.icon || "code", 22)}</span>
         <div class="project__links">
@@ -303,7 +234,6 @@ function initTheme() {
   const saved = localStorage.getItem("theme");
   const prefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
   document.documentElement.setAttribute("data-theme", saved || (prefersLight ? "light" : "dark"));
-
   $("#themeToggle")?.addEventListener("click", () => {
     const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
     document.documentElement.setAttribute("data-theme", next);
@@ -316,14 +246,9 @@ function initNav() {
   const links = $("#navLinks");
   const burger = $("#hamburger");
 
-  window.addEventListener("scroll", () => {
-    nav.classList.toggle("is-scrolled", window.scrollY > 20);
-  }, { passive: true });
+  window.addEventListener("scroll", () => nav.classList.toggle("is-scrolled", window.scrollY > 20), { passive: true });
 
-  burger?.addEventListener("click", () => {
-    links.classList.toggle("is-open");
-    burger.classList.toggle("is-open");
-  });
+  burger?.addEventListener("click", () => { links.classList.toggle("is-open"); burger.classList.toggle("is-open"); });
   links?.querySelectorAll("a").forEach((a) =>
     a.addEventListener("click", () => { links.classList.remove("is-open"); burger.classList.remove("is-open"); })
   );
@@ -332,21 +257,86 @@ function initNav() {
   const navLinks = $$(".nav__link");
   const obs = new IntersectionObserver((entries) => {
     entries.forEach((e) => {
-      if (e.isIntersecting) {
-        navLinks.forEach((l) => l.classList.toggle("is-active", l.getAttribute("href") === "#" + e.target.id));
-      }
+      if (e.isIntersecting) navLinks.forEach((l) => l.classList.toggle("is-active", l.getAttribute("href") === "#" + e.target.id));
     });
   }, { rootMargin: "-45% 0px -50% 0px" });
   sections.forEach((s) => obs.observe(s));
 }
 
-function initReveals() {
-  const obs = new IntersectionObserver((entries, o) => {
-    entries.forEach((e) => {
-      if (e.isIntersecting) { e.target.classList.add("is-visible"); o.unobserve(e.target); }
+function initProgress() {
+  const bar = $("#scrollProgress");
+  window.addEventListener("scroll", () => {
+    const h = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + "%";
+  }, { passive: true });
+}
+
+function initCursor() {
+  const dot = $("#cursorDot");
+  const ring = $("#cursorRing");
+  if (!dot || !ring) return;
+  if (window.matchMedia("(pointer: coarse)").matches) { dot.style.display = "none"; ring.style.display = "none"; return; }
+
+  let mx = 0, my = 0, rx = 0, ry = 0;
+  document.addEventListener("mousemove", (e) => {
+    mx = e.clientX; my = e.clientY;
+    dot.style.transform = `translate(${mx}px, ${my}px) translate(-50%, -50%)`;
+  });
+  function loop() {
+    rx += (mx - rx) * 0.15; ry += (my - ry) * 0.15;
+    ring.style.transform = `translate(${rx}px, ${ry}px) translate(-50%, -50%)`;
+    requestAnimationFrame(loop);
+  }
+  loop();
+
+  const hoverables = "a, button, .btn, .project, .cert, .contact-card, .fact, .skill, .icon-btn, .nav__link, input, textarea, [data-tilt]";
+  document.querySelectorAll(hoverables).forEach((el) => {
+    el.addEventListener("mouseenter", () => ring.classList.add("is-hover"));
+    el.addEventListener("mouseleave", () => ring.classList.remove("is-hover"));
+  });
+}
+
+function initParticles() {
+  const wrap = $("#particles");
+  if (!wrap) return;
+  const colors = ["#e8b85b", "#22d3ee", "#818cf8", "#34d399"];
+  const COUNT = 18;
+  for (let i = 0; i < COUNT; i++) {
+    const p = document.createElement("div");
+    p.className = "particle";
+    const size = 2 + Math.random() * 4;
+    p.style.width = size + "px";
+    p.style.height = size + "px";
+    p.style.left = Math.random() * 100 + "%";
+    p.style.background = colors[Math.floor(Math.random() * colors.length)];
+    p.style.animationDuration = (10 + Math.random() * 18) + "s";
+    p.style.animationDelay = (Math.random() * 15) + "s";
+    wrap.appendChild(p);
+  }
+}
+
+function initTilt() {
+  if (window.matchMedia("(pointer: coarse)").matches) return;
+  $$("[data-tilt]").forEach((el) => {
+    el.addEventListener("mousemove", (e) => {
+      const r = el.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5;
+      const y = (e.clientY - r.top) / r.height - 0.5;
+      el.style.transform = `perspective(900px) rotateX(${-y * 6}deg) rotateY(${x * 6}deg) translateY(-4px)`;
     });
-  }, { threshold: 0.1, rootMargin: "0px 0px -8% 0px" });
-  $$("[data-reveal]").forEach((el) => obs.observe(el));
+    el.addEventListener("mouseleave", () => { el.style.transform = ""; });
+  });
+}
+
+let revealObserver = null;
+function observeReveals() {
+  const els = $$("[data-reveal]:not(.is-visible)");
+  if (!revealObserver) {
+    revealObserver = new IntersectionObserver((entries, o) => {
+      entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("is-visible"); o.unobserve(e.target); } });
+    }, { threshold: 0.1, rootMargin: "0px 0px -8% 0px" });
+  }
+  els.forEach((el) => revealObserver.observe(el));
 }
 
 function initForm() {
@@ -371,7 +361,6 @@ function initYear() {
   if (y) y.textContent = new Date().getFullYear();
 }
 
-/* Boot */
 document.addEventListener("DOMContentLoaded", () => {
   renderSkills();
   renderProjects();
@@ -382,7 +371,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
   initTheme();
   initNav();
-  initReveals();
+  initProgress();
+  initCursor();
+  initParticles();
+  initTilt();
   initForm();
   initYear();
+  observeReveals();
 });
