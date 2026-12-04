@@ -102,7 +102,10 @@ const SITE_DATA = {
     { name: "CS50AI — Introduction to Artificial Intelligence with Python", meta: "HarvardX / edX · June 2026" },
     { name: "CS109xa — Machine Learning and AI with Python", meta: "HarvardX / edX · June 2026" },
     { name: "CS50P — Introduction to Programming with Python", meta: "HarvardX / edX · June 2026" },
-    { name: "HLS2X — Contract Law: From Trust to Promise to Contract", meta: "HarvardX / edX · June 2026" }
+    { name: "HLS2X — Contract Law: From Trust to Promise to Contract", meta: "HarvardX / edX · June 2026" },
+    { name: "CCNA 1 — Introduction to Networks", meta: "Cisco Networking Academy" },
+    { name: "CCNA 2 — Switching, Routing, and Wireless Essentials", meta: "Cisco Networking Academy" },
+    { name: "CCNP", meta: "Cisco" }
   ],
 
   contacts: [
