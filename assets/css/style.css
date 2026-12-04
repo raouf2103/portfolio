@@ -186,7 +186,13 @@ button { font-family: inherit; cursor: none; }
 .btn--sm { padding: 8px 14px; font-size: 13px; }
 
 /* ===================== HERO ===================== */
-.hero { padding: 150px 0 80px; position: relative; }
+.hero {
+  min-height: 100vh;
+  min-height: 100svh;
+  min-height: 100dvh;
+  padding: 150px 0 80px;
+  position: relative;
+}
 .hero__grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 60px; align-items: center; }
 
 .hero__kicker {
